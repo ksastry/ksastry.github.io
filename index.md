@@ -6,7 +6,7 @@ I am an Associate Professor of Economics and Public Affairs at Princeton Univers
 
 I study macroeconomics, with broad interests that also intersect with economic theory, the economics of innovation, and environmental economics. Two specific themes in my work are understanding the role of bounded rationality and social dynamics in business-cycle fluctuations and modeling how societies adapt to climate change through policy changes and technological innovation.
 
-I received an AB in Economics from Princeton in 2016 and a PhD in Economics from MIT in 2022. I am also a Faculty Research Fellow of the National Bureau of Economic Research in the Economic Fluctuations and Growth program and the Environment and Energy Economics program. My full CV can be found [here](files/kas_cv.pdf). You can contact me at ksastry at princeton dot edu.
+I received an AB in Economics from Princeton in 2016 and a PhD in Economics from MIT in 2022. I am also a Faculty Research Fellow of the National Bureau of Economic Research in the Economic Fluctuations and Growth program and the Environment and Energy Economics program. My work was also recognized by the [2026 Infosys Prize in Economics](https://www.infosysprize.org/laureates/2026/karthik-a-sastry.html). My full CV can be found [here](files/kas_cv.pdf). You can contact me at ksastry at princeton dot edu.
 
 ### Working Papers
 
@@ -69,9 +69,9 @@ Valor Econômico, [1](https://valorinternational.globo.com/agribusiness/news/202
 March 2026.
 
 "Quick-Fixing: Near-Rationality in Consumption and Savings Behavior," with Peter Andre, Joel P. Flynn, and Georgios Nikolakoudis. Revise and resubmit, _American Economic Review_.
-[Paper](files/Quick_Fixing_may26_web.pdf).
+[Paper](files/QuickFixing_Dec2026.pdf).
 [SSRN Link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4999497).
-May 2026.
+December 2026.
 
 
 ### Publications and Forthcoming Articles
